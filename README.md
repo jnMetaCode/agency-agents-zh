@@ -125,6 +125,21 @@
 </tr>
 </table>
 
+<table>
+<tr>
+<td width="25%" align="center" valign="middle">
+  <a href="https://console.x6.ai/register?code=LYdU2794">
+    <img src="assets/sponsor-x6ai.jpg" alt="x6.ai" width="100" height="100">
+  </a>
+</td>
+<td width="75%" valign="middle">
+
+感谢 [x6.ai](https://console.x6.ai/register?code=LYdU2794) 赞助本项目！一个 Key 直连 Claude、GPT、Gemini、Grok 及国产主流模型等 100+ 模型，缓存命中保底 91%。客户端一键下载登录、免配置，会员 $5/月起，支持支付宝、Visa、万事达。🎁 **通过[专属链接](https://console.x6.ai/register?code=LYdU2794)注册，送 8 折、9 折优惠券。**
+
+</td>
+</tr>
+</table>
+
 
 ---
 

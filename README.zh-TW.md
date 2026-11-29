@@ -123,6 +123,21 @@
 </tr>
 </table>
 
+<table>
+<tr>
+<td width="25%" align="center" valign="middle">
+  <a href="https://console.x6.ai/register?code=LYdU2794">
+    <img src="assets/sponsor-x6ai.jpg" alt="x6.ai" width="100" height="100">
+  </a>
+</td>
+<td width="75%" valign="middle">
+
+感謝 [x6.ai](https://console.x6.ai/register?code=LYdU2794) 贊助本專案！一個 Key 直連 Claude、GPT、Gemini、Grok 及中國大陸主流模型等 100+ 模型，快取命中率至少 91%。用戶端一鍵下載登入，免設定，會員每月 5 美元起，支援支付寶、Visa、萬事達卡。🎁 **透過[專屬連結](https://console.x6.ai/register?code=LYdU2794)註冊，即贈 8 折、9 折優惠券。**
+
+</td>
+</tr>
+</table>
+
 
 ---
 
