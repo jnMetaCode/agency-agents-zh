@@ -46,6 +46,26 @@
 
 <table>
 <tr>
+<td width="25%" align="center" valign="middle">
+  <a href="https://modelgo.ai/?utm_source=agency-agents-zh&amp;utm_medium=sponsorship&amp;utm_content=readme&amp;campaign_id=agency-agents-zh&amp;ad_group_id=readme">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/sponsors/modelgo-white.svg">
+      <img src="assets/sponsors/modelgo-black.svg" alt="ModelGo" width="200">
+    </picture>
+  </a>
+</td>
+<td width="75%" valign="middle">
+
+[ModelGo](https://modelgo.ai/?utm_source=agency-agents-zh&utm_medium=sponsorship&utm_content=readme&campaign_id=agency-agents-zh&ad_group_id=readme) 是穩定的企業級 AI 大模型 API 平臺，一個 API Key 即可呼叫 Claude、GPT、Gemini、DeepSeek 等最新主流模型，相容於 OpenAI 與 Anthropic 協定。每筆呼叫費用均可查詢，並提供視覺化儀表板，支援預算與消費上限管理。
+
+🎁 **[註冊](https://modelgo.ai/?utm_source=agency-agents-zh&utm_medium=sponsorship&utm_content=readme&campaign_id=agency-agents-zh&ad_group_id=readme)即享 6 折 DeepSeek V4.1 Flash，首次儲值可享 25 美元獎勵。**
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
 <td width="25%">
   <a href="https://cubence.com/signup?code=SCW29JP9">
     <img src="assets/sponsor-cubence.jpeg" alt="Cubence — 專業 AI API 閘道器，穩定高效的 API 中轉服務，支援 Claude Code、Codex、Gemini 等多種模型" width="100%">
