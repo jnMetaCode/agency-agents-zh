@@ -11,6 +11,7 @@
 # 支持的工具：
 #   antigravity  — Antigravity skill 文件 (~/.gemini/antigravity/skills/)
 #   gemini-cli   — Gemini CLI 扩展 (skills/ + gemini-extension.json)
+#   dsh          — DeepSeek Harness skill (~/.dsh/skills/)
 #   opencode     — OpenCode agent 文件 (.opencode/agent/*.md)
 #   cursor       — Cursor rule 文件 (.cursor/rules/*.mdc)
 #   trae         — Trae rule 文件 (.trae/rules/*.md)
@@ -142,6 +143,37 @@ ${body}
 HEREDOC
 }
 
+
+convert_dsh() {
+  local file="$1"
+  local name description slug dept outdir outfile body
+
+  name="$(get_field "name" "$file")"
+  description="$(get_field "description" "$file")"
+  slug="$(slugify_from_file "$file")"
+  body="$(get_body "$file")"
+  # 部门 = 相对路径第一段（engineering/xxx.md -> engineering）
+  dept="${file#"$REPO_ROOT"/}"
+  dept="${dept%%/*}"
+
+  outdir="$OUT_DIR/dsh/$slug"
+  outfile="$outdir/SKILL.md"
+  mkdir -p "$outdir"
+
+  # DSH 要求 name 为 /^[a-z0-9]+(?:-[a-z0-9]+)*$/，中文角色名放 display_name
+  cat > "$outfile" <<HEREDOC
+---
+name: ${slug}
+display_name: ${name}
+description: ${description}
+category: ${dept}
+metadata:
+  source: jnMetaCode/agency-agents-zh
+  upstream_name: ${name}
+---
+${body}
+HEREDOC
+}
 convert_gemini_cli() {
   local file="$1"
   local name description slug outdir outfile body
@@ -731,6 +763,7 @@ run_conversions() {
       case "$tool" in
         antigravity) convert_antigravity "$file" ;;
         gemini-cli)  convert_gemini_cli  "$file" ;;
+        dsh)         convert_dsh         "$file" ;;
         opencode)    convert_opencode    "$file" ;;
         cursor)      convert_cursor      "$file" ;;
         trae)        convert_trae        "$file" ;;
@@ -771,7 +804,7 @@ main() {
     esac
   done
 
-  local valid_tools=("antigravity" "gemini-cli" "opencode" "cursor" "trae" "aider" "windsurf" "openclaw" "qwen" "codex" "deerflow" "workbuddy" "codewhale" "hermes" "kiro" "qoder" "zcode" "qwenpaw" "all")
+  local valid_tools=("antigravity" "gemini-cli" "opencode" "cursor" "trae" "aider" "windsurf" "openclaw" "qwen" "codex" "deerflow" "workbuddy" "codewhale" "hermes" "kiro" "qoder" "zcode" "qwenpaw" "dsh" "all")
   local valid=false
   for t in "${valid_tools[@]}"; do [[ "$t" == "$tool" ]] && valid=true && break; done
   if ! $valid; then
@@ -787,7 +820,7 @@ main() {
 
   local tools_to_run=()
   if [[ "$tool" == "all" ]]; then
-    tools_to_run=("antigravity" "gemini-cli" "opencode" "cursor" "trae" "aider" "windsurf" "openclaw" "qwen" "codex" "deerflow" "workbuddy" "codewhale" "hermes" "kiro" "qoder" "zcode" "qwenpaw")
+    tools_to_run=("antigravity" "gemini-cli" "opencode" "cursor" "trae" "aider" "windsurf" "openclaw" "qwen" "codex" "deerflow" "workbuddy" "codewhale" "hermes" "kiro" "qoder" "zcode" "qwenpaw" "dsh")
   else
     tools_to_run=("$tool")
   fi
