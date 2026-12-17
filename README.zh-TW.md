@@ -58,7 +58,7 @@
 
 [ModelGo](https://modelgo.ai/?utm_source=agency-agents-zh&utm_medium=sponsorship&utm_content=readme&campaign_id=agency-agents-zh&ad_group_id=readme) 是穩定的企業級 AI 大模型 API 平臺，一個 API Key 即可呼叫 Claude、GPT、Gemini、DeepSeek 等最新主流模型，相容於 OpenAI 與 Anthropic 協定。每筆呼叫費用均可查詢，並提供視覺化儀表板，支援預算與消費上限管理。
 
-🎁 **[註冊](https://modelgo.ai/?utm_source=agency-agents-zh&utm_medium=sponsorship&utm_content=readme&campaign_id=agency-agents-zh&ad_group_id=readme)即享 6 折 DeepSeek V4.1 Flash，首次儲值可享 25 美元獎勵。**
+🎁 **[註冊](https://modelgo.ai/?utm_source=agency-agents-zh&utm_medium=sponsorship&utm_content=readme&campaign_id=agency-agents-zh&ad_group_id=readme)享 5 折 DeepSeek V4.1 Flash 1214 最新版，首次儲值可享 25 美元獎勵。**
 
 </td>
 </tr>
