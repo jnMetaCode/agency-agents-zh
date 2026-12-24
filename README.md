@@ -100,6 +100,24 @@
 
 <table>
 <tr>
+<td width="25%" align="center" valign="middle">
+  <a href="https://www.thordata.com/products/serp-api?op=flora&amp;from=agency-agents-zh">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/sponsors/thordata-white.svg">
+      <img src="assets/sponsors/thordata-black.svg" alt="Thordata — 让 AI 专家实时搜索与获取信息" width="110">
+    </picture>
+  </a>
+</td>
+<td width="75%" valign="middle">
+
+感谢 [Thordata](https://www.thordata.com/products/serp-api?op=flora&from=agency-agents-zh) 赞助本项目！**Thordata：让 AI 专家实时搜索与获取信息**。为研究、营销、销售和分析类 AI Agent 提供实时搜索结果与结构化数据，帮助智能体快速完成资料检索、市场调研和信息分析。
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
 <td width="25%">
   <a href="https://apixo.ai/zh?utm_source=github&utm_medium=sponsorship&utm_campaign=agency_agents&utm_content=logo" target="_blank">
     <img src="assets/sponsors/apixo-ai-card-450x250.png" alt="APIXO AI: 一站式 AI 视频制作与多模态创作平台" width="100%">
