@@ -32,6 +32,53 @@
 
 ## 🙏 赞助商 &nbsp;<sub>想出现在这里？联系 [jnMetaCode@qq.com](mailto:jnMetaCode@qq.com)</sub>
 
+<p align="center">
+  <a href="https://apinebula.ai/V6ekjG">
+    <img src="assets/sponsor-apinebula.jpeg" alt="APINEBULA — 企业级 AI 聚合平台，聚合 Claude / GPT / Gemini 满血模型，一个接口接入全球顶尖大模型，价格低至 1 折起" width="100%">
+  </a>
+</p>
+
+感谢 [APINEBULA](https://apinebula.ai/V6ekjG) 大屏赞助本项目！APINEBULA 是银河录像局旗下的企业级 AI 聚合平台，背靠大平台资源，面向开发者、团队与企业用户提供稳定、高性价比的大模型 API 接入服务。平台聚合 Claude、GPT、Gemini 等主流满血模型，一个接口接入全球顶尖 AI 大模型，各大模型价格低至 1 折起，支持企业级高并发、正式合同、对公打款与开票服务，适合 AI 编程、Agent 开发、业务系统集成等多种场景！
+
+🎁 **通过[此链接](https://apinebula.ai/V6ekjG)注册并在充值时填写 "agent" 优惠码可享九折优惠！**
+
+<hr>
+
+<table>
+<tr>
+<td width="25%" align="center" valign="middle">
+  <a href="https://modelgo.ai/?utm_source=agency-agents-zh&amp;utm_medium=sponsorship&amp;utm_content=readme&amp;campaign_id=agency-agents-zh&amp;ad_group_id=readme">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/sponsors/modelgo-white.svg">
+      <img src="assets/sponsors/modelgo-black.svg" alt="ModelGo" width="200">
+    </picture>
+  </a>
+</td>
+<td width="75%" valign="middle">
+
+[ModelGo](https://modelgo.ai/?utm_source=agency-agents-zh&utm_medium=sponsorship&utm_content=readme&campaign_id=agency-agents-zh&ad_group_id=readme) 是稳定的企业级 AI 大模型 API 平台，一个 API Key 即可调用 Claude、GPT、Gemini、DeepSeek 等最新主流模型，兼容 OpenAI 与 Anthropic 协议。调用费用逐笔可查，提供可视化看板，支持预算与消费上限管理。
+
+🎁 **[注册](https://modelgo.ai/?utm_source=agency-agents-zh&utm_medium=sponsorship&utm_content=readme&campaign_id=agency-agents-zh&ad_group_id=readme)享 5 折 DeepSeek V4.1 Flash 1214 最新版，首次充值可享 25 美元奖励。**
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="25%">
+  <a href="https://cubence.com/signup?code=SCW29JP9">
+    <img src="assets/sponsor-cubence.jpeg" alt="Cubence — 专业 AI API 网关，稳定高效的 API 中转服务，支持 Claude Code、Codex、Gemini 等多种模型" width="100%">
+  </a>
+</td>
+<td width="75%" valign="middle">
+
+感谢 [Cubence](https://cubence.com/signup?code=SCW29JP9) 对本项目的支持。Cubence 是一家致力为客户提供稳定、高效的 API 中转服务商。从 25 年 9 月运营至今，提供了 Claude Code、Codex、Gemini 等多种模型支持。🎁 **通过[此链接](https://cubence.com/signup?code=SCW29JP9)注册的用户，首次购买时填写专属优惠码 `AGENCY` 即可享受 9 折优惠！**
+
+</td>
+</tr>
+</table>
+
 <table>
 <tr>
 <td width="25%" align="center" valign="middle">
@@ -50,6 +97,22 @@
 </td>
 </tr>
 </table>
+
+<table>
+<tr>
+<td width="25%" align="center" valign="middle">
+  <a href="https://console.x6.ai/register?code=LYdU2794">
+    <img src="assets/sponsor-x6ai.jpg" alt="x6.ai" width="100" height="100">
+  </a>
+</td>
+<td width="75%" valign="middle">
+
+感谢 [x6.ai](https://console.x6.ai/register?code=LYdU2794) 赞助本项目！一个 Key 直连 Claude、GPT、Gemini、Grok 及国产主流模型等 100+ 模型，缓存命中保底 91%。客户端一键下载登录、免配置，会员 $5/月起，支持支付宝、Visa、万事达。🎁 **通过[专属链接](https://console.x6.ai/register?code=LYdU2794)注册，送 8 折、9 折优惠券。**
+
+</td>
+</tr>
+</table>
+
 
 ---
 
