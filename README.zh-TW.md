@@ -48,10 +48,7 @@
 <tr>
 <td width="25%" align="center" valign="middle">
   <a href="https://modelgo.ai/?utm_source=agency-agents-zh&amp;utm_medium=sponsorship&amp;utm_content=readme&amp;campaign_id=agency-agents-zh&amp;ad_group_id=readme">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/sponsors/modelgo-white.svg">
-      <img src="assets/sponsors/modelgo-black.svg" alt="ModelGo" width="200">
-    </picture>
+    <img src="assets/sponsors/modelgo-black.svg" alt="ModelGo" width="200">
   </a>
 </td>
 <td width="75%" valign="middle">
