@@ -101,56 +101,6 @@
 <table>
 <tr>
 <td width="25%" align="center" valign="middle">
-  <a href="https://www.thordata.com/products/serp-api?op=flora&amp;from=agency-agents-zh">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/sponsors/thordata-white.svg">
-      <img src="assets/sponsors/thordata-black.svg" alt="Thordata — 讓 AI 專家即時搜尋與取得資訊" width="110">
-    </picture>
-  </a>
-</td>
-<td width="75%" valign="middle">
-
-感謝 [Thordata](https://www.thordata.com/products/serp-api?op=flora&from=agency-agents-zh) 贊助本專案！**Thordata：讓 AI 專家即時搜尋與取得資訊**。為研究、行銷、銷售和分析類 AI Agent 提供即時搜尋結果與結構化資料，幫助智慧體快速完成資料檢索、市場調研和資訊分析。
-
-</td>
-</tr>
-</table>
-
-<table>
-<tr>
-<td width="25%">
-  <a href="https://apixo.ai/zh?utm_source=github&utm_medium=sponsorship&utm_campaign=agency_agents&utm_content=logo" target="_blank"><img src="assets/sponsors/apixo-ai-card-450x250.png" alt="APIXO AI: 一站式 AI 影片製作與多模態創作平台" width="100%"></a>
-</td>
-<td width="75%" valign="middle">
-
-**[APIXO AI](https://apixo.ai/zh?utm_source=github&utm_medium=sponsorship&utm_campaign=agency_agents&utm_content=brand_mention)：一站式 AI 影片製作與多模態創作平台**
-原生支援 MCP 協議與統一多模態 API，一鍵直連各類 Agent 框架與自動化工作流。
-整合 Seedream 5.5 旗艦生圖（**[API 低至 $0.014/張起](https://apixo.ai/zh/models/seedream-5-5?utm_source=github&utm_medium=sponsorship&utm_campaign=agency_agents&utm_content=seedream_5_5)**）、Seedance 2.5 影片與 Suno 音樂模型。大中華區開發者免海外信用卡、支援銀聯即開即用，註冊即送免費體驗額度！
-👉 **[快速查看 MCP 協議整合指南與串接範例 →](https://apixo.ai/zh/mcp?utm_source=github&utm_medium=sponsorship&utm_campaign=agency_agents&utm_content=mcp_page)**
-
-</td>
-</tr>
-</table>
-
-
-<table>
-<tr>
-<td width="25%">
-  <a href="https://beichenapi.com/register?aff=RM34GKKSY7EC">
-    <img src="assets/sponsor-beichenapi.jpg" alt="北辰 API — 穩定、高效的多模型 API 聚合服務" width="100%">
-  </a>
-</td>
-<td width="75%" valign="middle">
-
-感謝 [北辰 API](https://beichenapi.com/register?aff=RM34GKKSY7EC) 贊助本專案！北辰 API 提供穩定、高效的多模型 API 聚合服務，支援 DeepSeek、GPT-6.1、Gemini 4A / 4C、Kimi K3.1 Pro 等主流模型，適用於 AI 程式設計、Agent 開發及多模型呼叫場景。平臺目前已上線 Kimi K3.1 Pro、GPT-6.1 Terra、Gemini 4A / 4C，並提供自建 Gemini / GPT / DS 號池，接入便捷，適合開發者與團隊使用。🎁 透過[此連結註冊](https://beichenapi.com/register?aff=RM34GKKSY7EC)即可了解更多服務資訊。
-
-</td>
-</tr>
-</table>
-
-<table>
-<tr>
-<td width="25%" align="center" valign="middle">
   <a href="https://console.x6.ai/register?code=LYdU2794">
     <img src="assets/sponsor-x6ai.jpg" alt="x6.ai" width="100" height="100">
   </a>
