@@ -129,6 +129,25 @@
 </tr>
 </table>
 
+<table>
+<tr>
+<td width="25%" align="center" valign="middle">
+  <a href="https://modelflare.dev/sign-up?utm_source=github&amp;utm_campaign=agency-agents-zh">
+    <img src="assets/sponsor-modelflare.png" alt="Modelflare" width="100%">
+  </a>
+</td>
+<td width="75%" valign="middle">
+
+感謝 [Modelflare](https://modelflare.dev/sign-up?utm_source=github&utm_campaign=agency-agents-zh) 贊助本專案！Modelflare 由美國 Havenbyte LLC 營運，主打滿血穩定不摻水，可低成本使用 GPT、Claude、Gemini、Grok 及圖片、影片等 200+ 模型，部分 OpenAI 分組還享快取補償。
+
+🎁 **透過[專屬連結](https://modelflare.dev/sign-up?utm_source=github&utm_campaign=agency-agents-zh)註冊即贈 US\$0.25。** 單筆儲值 US\$20 可解鎖 GPT 0.015 倍特惠分組，單筆儲值 US\$50 可解鎖 Claude 0.1 倍特惠分組。
+
+支援全球（含中國大陸）正規商務合作及企業諮詢。
+
+</td>
+</tr>
+</table>
+
 ---
 
 ## 🚀 讓角色庫跑起來 · Agency Orchestrator
