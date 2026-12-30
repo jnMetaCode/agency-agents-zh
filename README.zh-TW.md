@@ -110,6 +110,24 @@
 </tr>
 </table>
 
+<table>
+<tr>
+<td width="25%" align="center" valign="middle">
+  <a href="https://a6api.ai/?auth=register&amp;aff=MSfe">
+    <img src="assets/sponsor-a6api.jpg" alt="A6 Token 交易所" width="100%">
+  </a>
+</td>
+<td width="75%" valign="middle">
+
+感謝 [A6 Token 交易所](https://a6api.ai/?auth=register&aff=MSfe) 贊助本專案！A6 是 AI Token 交易平臺，主打「Token 界的拼多多」。
+
+🛒 **萬家競價，一站比價**。GPT 倍率低至 0.01，一個 API Key 即可呼叫全網模型，智慧路由自動挑選又快又省的管道。<br>
+🛡️ **保真管道，假一賠十**。平臺嚴查模型摻水、假冒和 Token 虛標。<br>
+🎁 **每天免費 1000 萬 Token**，額度每日自動更新。每邀請 1 位好友註冊，再送 1000 萬 Token，邀請獎勵永不過期！
+
+</td>
+</tr>
+</table>
 
 ---
 
