@@ -138,7 +138,7 @@
 </td>
 <td width="75%" valign="middle">
 
-感谢 [Modelflare](https://modelflare.dev/sign-up?utm_source=github&utm_campaign=agency-agents-zh) 赞助本项目！Modelflare 由美国 Havenbyte LLC 运营，主打满血稳定不掺水，可低成本使用 GPT、Claude、Gemini、Grok 及图片、视频等 200+ 模型，部分 OpenAI 分组还享缓存补偿。
+感谢 [Modelflare](https://modelflare.dev/sign-up?utm_source=github&utm_campaign=agency-agents-zh) 赞助本项目！Modelflare 由美国 Havenbyte LLC 运营，主打满血稳定不掺水，可低成本使用 GPT、Claude、Gemini、Grok 及图片、视频等 200+ 模型。指定 OpenAI 分组提供 65% / 75% / 85% 每日缓存命中率保障；支持 24 小时无理由退款。
 
 🎁 **通过[专属链接](https://modelflare.dev/sign-up?utm_source=github&utm_campaign=agency-agents-zh)注册即送 US\$0.25。** 单笔充值 US\$20 可解锁 GPT 0.015 倍特惠分组，单笔充值 US\$50 可解锁 Claude 0.1 倍特惠分组。
 
