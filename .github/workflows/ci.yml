@@ -22,6 +22,15 @@ jobs:
       - name: Run example regression tests
         run: python -m unittest discover -s scripts/tests -p 'test_*.py' -v
 
+  windows-installer:
+    name: Test Windows installer failures
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run isolated installer regressions
+        shell: powershell
+        run: .\scripts\tests\test_install.ps1
+
   validate:
     name: Validate agent files
     runs-on: ubuntu-latest

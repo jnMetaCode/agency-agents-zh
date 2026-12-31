@@ -198,7 +198,7 @@ function Install-Copilot {
 function Install-Antigravity {
     $src  = Join-Path $Integrations "antigravity"
     $dest = Join-Path $Home_ ".gemini\antigravity\skills"
-    if (-not (Test-Path $src)) { Write-Err "integrations\antigravity 不存在，请先运行 convert.ps1"; return }
+    if (-not (Test-Path $src)) { throw "integrations\antigravity 不存在，请先运行 convert.ps1" }
     $count = 0
     Get-ChildItem -Path $src -Directory | ForEach-Object {
         $skillDest = Join-Path $dest $_.Name
@@ -212,7 +212,7 @@ function Install-Antigravity {
 function Install-GeminiCli {
     $src  = Join-Path $Integrations "gemini-cli"
     $dest = Join-Path $Home_ ".gemini\extensions\agency-agents"
-    if (-not (Test-Path $src)) { Write-Err "integrations\gemini-cli 不存在，请先运行 convert.ps1"; return }
+    if (-not (Test-Path $src)) { throw "integrations\gemini-cli 不存在，请先运行 convert.ps1" }
     New-Item -ItemType Directory -Force -Path (Join-Path $dest "skills") | Out-Null
     Copy-Item (Join-Path $src "gemini-extension.json") -Destination $dest
     $count = 0
@@ -228,7 +228,7 @@ function Install-GeminiCli {
 function Install-OpenCode {
     $src  = Join-Path $Integrations "opencode\agents"
     $dest = Join-Path (Get-Location) ".opencode\agents"
-    if (-not (Test-Path $src)) { Write-Err "integrations\opencode 不存在，请先运行 convert.ps1"; return }
+    if (-not (Test-Path $src)) { throw "integrations\opencode 不存在，请先运行 convert.ps1" }
     New-Item -ItemType Directory -Force -Path $dest | Out-Null
     $count = (Get-ChildItem -Path $src -Filter "*.md" | ForEach-Object { Copy-Item $_.FullName -Destination $dest; 1 } | Measure-Object -Sum).Sum
     Write-OK "OpenCode: $count 个智能体 -> $dest"
@@ -238,7 +238,7 @@ function Install-OpenCode {
 function Install-OpenClaw {
     $src  = Join-Path $Integrations "openclaw"
     $dest = Join-Path $Home_ ".openclaw\agency-agents"
-    if (-not (Test-Path $src)) { Write-Err "integrations\openclaw 不存在，请先运行 convert.ps1"; return }
+    if (-not (Test-Path $src)) { throw "integrations\openclaw 不存在，请先运行 convert.ps1" }
     $count = 0
     Get-ChildItem -Path $src -Directory | ForEach-Object {
         $wsDest = Join-Path $dest $_.Name
@@ -266,7 +266,7 @@ function Install-OpenClaw {
 function Install-Cursor {
     $src  = Join-Path $Integrations "cursor\rules"
     $dest = Join-Path (Get-Location) ".cursor\rules"
-    if (-not (Test-Path $src)) { Write-Err "integrations\cursor 不存在，请先运行 convert.ps1"; return }
+    if (-not (Test-Path $src)) { throw "integrations\cursor 不存在，请先运行 convert.ps1" }
     New-Item -ItemType Directory -Force -Path $dest | Out-Null
     $count = (Get-ChildItem -Path $src -Filter "*.mdc" | ForEach-Object { Copy-Item $_.FullName -Destination $dest; 1 } | Measure-Object -Sum).Sum
     Write-OK "Cursor: $count 个规则 -> $dest"
@@ -276,7 +276,7 @@ function Install-Cursor {
 function Install-Trae {
     $src  = Join-Path $Integrations "trae\rules"
     $dest = Join-Path (Get-Location) ".trae\rules"
-    if (-not (Test-Path $src)) { Write-Err "integrations\trae 不存在，请先运行 convert.ps1"; return }
+    if (-not (Test-Path $src)) { throw "integrations\trae 不存在，请先运行 convert.ps1" }
     New-Item -ItemType Directory -Force -Path $dest | Out-Null
     $count = (Get-ChildItem -Path $src -Filter "*.md" | ForEach-Object { Copy-Item $_.FullName -Destination $dest; 1 } | Measure-Object -Sum).Sum
     Write-OK "Trae: $count 个规则 -> $dest"
@@ -286,7 +286,7 @@ function Install-Trae {
 function Install-Aider {
     $src  = Join-Path $Integrations "aider\CONVENTIONS.md"
     $dest = Join-Path (Get-Location) "CONVENTIONS.md"
-    if (-not (Test-Path $src)) { Write-Err "integrations\aider\CONVENTIONS.md 不存在，请先运行 convert.ps1"; return }
+    if (-not (Test-Path $src)) { throw "integrations\aider\CONVENTIONS.md 不存在，请先运行 convert.ps1" }
     if (Test-Path $dest) { Write-Warn "Aider: CONVENTIONS.md 已存在，删除后重试。"; return }
     Copy-Item $src -Destination $dest
     Write-OK "Aider: 已安装 -> $dest"
@@ -296,7 +296,7 @@ function Install-Aider {
 function Install-Windsurf {
     $src  = Join-Path $Integrations "windsurf\.windsurfrules"
     $dest = Join-Path (Get-Location) ".windsurfrules"
-    if (-not (Test-Path $src)) { Write-Err "integrations\windsurf\.windsurfrules 不存在，请先运行 convert.ps1"; return }
+    if (-not (Test-Path $src)) { throw "integrations\windsurf\.windsurfrules 不存在，请先运行 convert.ps1" }
     if (Test-Path $dest) { Write-Warn "Windsurf: .windsurfrules 已存在，删除后重试。"; return }
     Copy-Item $src -Destination $dest
     Write-OK "Windsurf: 已安装 -> $dest"
@@ -306,7 +306,7 @@ function Install-Windsurf {
 function Install-Qwen {
     $src  = Join-Path $Integrations "qwen\agents"
     $dest = Join-Path (Get-Location) ".qwen\agents"
-    if (-not (Test-Path $src)) { Write-Err "integrations\qwen 不存在，请先运行 convert.ps1"; return }
+    if (-not (Test-Path $src)) { throw "integrations\qwen 不存在，请先运行 convert.ps1" }
     New-Item -ItemType Directory -Force -Path $dest | Out-Null
     $count = (Get-ChildItem -Path $src -Filter "*.md" | ForEach-Object { Copy-Item $_.FullName -Destination $dest; 1 } | Measure-Object -Sum).Sum
     Write-OK "Qwen Code: $count 个智能体 -> $dest"
@@ -316,7 +316,7 @@ function Install-Qwen {
 function Install-Codex {
     $src  = Join-Path $Integrations "codex\agents"
     $dest = Join-Path (Get-Location) ".codex\agents"
-    if (-not (Test-Path $src)) { Write-Err "integrations\codex 不存在，请先运行 convert.ps1"; return }
+    if (-not (Test-Path $src)) { throw "integrations\codex 不存在，请先运行 convert.ps1" }
     New-Item -ItemType Directory -Force -Path $dest | Out-Null
     $count = (Get-ChildItem -Path $src -Filter "*.toml" | ForEach-Object { Copy-Item $_.FullName -Destination $dest; 1 } | Measure-Object -Sum).Sum
     Write-OK "Codex CLI: $count 个智能体 -> $dest"
@@ -326,7 +326,7 @@ function Install-Codex {
 function Install-DeerFlow {
     $src  = Join-Path $Integrations "deerflow"
     $dest = if ($env:DEERFLOW_SKILLS_DIR) { $env:DEERFLOW_SKILLS_DIR } else { Join-Path (Get-Location) "skills\custom" }
-    if (-not (Test-Path $src)) { Write-Err "integrations\deerflow 不存在，请先运行 convert.ps1"; return }
+    if (-not (Test-Path $src)) { throw "integrations\deerflow 不存在，请先运行 convert.ps1" }
     $count = 0
     Get-ChildItem -Path $src -Directory | ForEach-Object {
         $skillFile = Join-Path $_.FullName "SKILL.md"
@@ -344,7 +344,7 @@ function Install-DeerFlow {
 function Install-WorkBuddy {
     $src  = Join-Path $Integrations "workbuddy"
     $dest = Join-Path $Home_ ".workbuddy\skills"
-    if (-not (Test-Path $src)) { Write-Err "integrations\workbuddy 不存在，请先运行 convert.ps1 -Tool workbuddy"; return }
+    if (-not (Test-Path $src)) { throw "integrations\workbuddy 不存在，请先运行 convert.ps1 -Tool workbuddy" }
     $count = 0
     Get-ChildItem -Path $src -Directory | ForEach-Object {
         $skillFile = Join-Path $_.FullName "SKILL.md"
@@ -444,7 +444,7 @@ function Install-Hermes {
 function Install-ZCode {
     $src  = Join-Path $Integrations "zcode"
     $dest = Join-Path $Home_ ".zcode\agents"
-    if (-not (Test-Path $src)) { Write-Err "integrations\zcode 不存在，请先运行 convert.ps1 -Tool zcode"; return }
+    if (-not (Test-Path $src)) { throw "integrations\zcode 不存在，请先运行 convert.ps1 -Tool zcode" }
     New-Item -ItemType Directory -Force -Path $dest | Out-Null
     # 智谱 ZCode subagent 格式：.md 文件（带 YAML frontmatter）
     # 参考：https://zcode.z.ai/en/docs/subagents
@@ -457,7 +457,7 @@ function Install-ZCode {
 function Install-QwenPaw {
     $src  = Join-Path $Integrations "qwenpaw"
     $dest = Join-Path $Home_ ".qwenpaw\skill_pool"
-    if (-not (Test-Path $src)) { Write-Err "integrations\qwenpaw 不存在，请先运行 convert.ps1 -Tool qwenpaw"; return }
+    if (-not (Test-Path $src)) { throw "integrations\qwenpaw 不存在，请先运行 convert.ps1 -Tool qwenpaw" }
     $count = 0
     Get-ChildItem -Path $src -Directory | ForEach-Object {
         $skillFile = Join-Path $_.FullName "SKILL.md"
@@ -475,7 +475,7 @@ function Install-QwenPaw {
 function Install-Kiro {
     $src  = Join-Path $Integrations "kiro"
     $dest = Join-Path $Home_ ".kiro\agents"
-    if (-not (Test-Path $src)) { Write-Err "integrations\kiro 不存在，请先运行 convert.ps1"; return }
+    if (-not (Test-Path $src)) { throw "integrations\kiro 不存在，请先运行 convert.ps1" }
     New-Item -ItemType Directory -Force -Path $dest | Out-Null
     # Kiro 自定义智能体格式：.md 文件（带 YAML frontmatter）
     # 参考：https://kiro.dev/docs/chat/subagents/
@@ -558,7 +558,12 @@ Write-Host ""
 # 单个工具失败（如 Hermes 多 profile 未指定 -Profile）不应中断其余工具的安装（issue #102）
 $script:FailedTools = @()
 foreach ($t in $selectedTools) {
-    Install-Tool $t
+    try {
+        Install-Tool $t
+    } catch {
+        Write-Err "$($t): $($_.Exception.Message)"
+        $script:FailedTools += $t
+    }
 }
 
 $failedCount = @($script:FailedTools).Count
