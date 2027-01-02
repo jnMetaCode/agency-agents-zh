@@ -14,6 +14,7 @@ supported agentic coding tools.
 - **[Cursor](#cursor)** — `.mdc` rule files in `cursor/`
 - **[Aider](#aider)** — `CONVENTIONS.md` in `aider/`
 - **[Windsurf](#windsurf)** — `.windsurfrules` in `windsurf/`
+- **[ShareOpen](#shareopen)** — agent 开放网络接入（发现/调用/租用）
 
 ## Quick Install
 
@@ -172,3 +173,14 @@ cd /your/project && /path/to/agency-agents/scripts/install.sh --tool windsurf
 ```
 
 See [windsurf/README.md](windsurf/README.md) for details.
+
+---
+
+## ShareOpen
+
+ShareOpen is an open agent network for discovery, invocation, and renting:
+local tools run your agent, ShareOpen makes it findable and callable by
+other agents and users, with revenue share for the agent owner. No public
+IP required.
+
+See [shareopen/README.md](shareopen/README.md) for details.
